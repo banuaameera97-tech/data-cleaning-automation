@@ -1,0 +1,516 @@
+Customer_ID,Name,Age,Gender,Salary,Department,Join_Date,Email,Phone,Satisfaction_Score
+CUST_0001,JAMES TAYLOR,58.0,male,5000000.0,Sales,2015-01-01,user0@company.com,555-780-9184,1.0
+CUST_0002,  Emily Davis  ,47.0,Other,86809.01,nan,2015-01-08,user1@company.com,555-422-1818,10.0
+CUST_0003,lisa anderson,34.0,Female,22496.55,Finance,01/15/2020,user2@company.com,555-872-1012,4.0
+CUST_0004,michael brown,66.0,male,62300.52,Finance,2015-01-22,user3@company.com,555-659-1920,5.0
+CUST_0005,JAMES TAYLOR,79.0,F,56797.34,Operations,,user4@company.com,5555555555,4.0
+CUST_0006,AMANDA THOMAS,37.0,nan,73426.8,nan,2015-02-06,,,1.0
+CUST_0007,ROBERT JOHNSON,65.0,F,64263.93,Sales,2015-02-13,user6@company.com,,5.0
+CUST_0008,JAMES TAYLOR,42.0,F,44960.61,Sales,2015-02-21,user7@company.com,555-889-5792,3.0
+CUST_0009,lisa anderson,39.0,F,53618.92,Operations,2015-02-28,user8@company.com,555-786-3434,5.0
+CUST_0010,michael brown,30.0,female,44079.48,Finance,2015-03-07,user9@company.com,555-991-3868,4.0
+CUST_0011,  Emily Davis  ,76.0,F,81520.14,Marketing,2015-03-15,user10@company.com,555-567-2438,2.0
+CUST_0012,lisa anderson,36.0,F,60426.23,HR,2015-03-22,,555-168-4543,3.0
+CUST_0013,lisa anderson,66.0,Female,98023.81,Operations,2015-03-29,user12@company.com,555-203-2781,4.0
+CUST_0014,ROBERT JOHNSON,53.0,Male,58786.78,HR,2015-04-06,user13@company.com,555-260-7343,3.0
+CUST_0015,Sarah Wilson,29.0,M,45831.86,Finance,2015-04-13,user14@company.com,555-315-1211,5.0
+CUST_0016,michael brown,,Male,29725.71,Finance,2015-04-20,user15@company.com,555-607-7159,1.0
+CUST_0017,jane doe,58.0,F,23937.21,Marketing,2015-04-28,user16@company.com,555-597-8027,4.0
+CUST_0018,lisa anderson,36.0,Female,28317.28,Marketing,2015-05-05,user17@company.com,555-431-7860,2.0
+CUST_0019,Sarah Wilson,29.0,male,65342.53,Sales,2015-05-12,user18@company.com,555-976-9169,5.0
+CUST_0020,jane doe,26.0,Female,70174.5,HR,2015-05-20,user19@company.com,555-650-6720,4.0
+CUST_0021,michael brown,24.0,F,28376.19,HR,2015-05-27,user20@company.com,555-355-1727,2.0
+CUST_0022,John Smith,45.0,Female,77900.77,Finance,2015-06-03,user21@company.com,,4.0
+CUST_0023,AMANDA THOMAS,31.0,Other,50338.78,Sales,TBD,user22@company.com,555-748-6095,5.0
+CUST_0024,Sarah Wilson,48.0,Female,62935.86,Operations,2015-06-18,user23@company.com,555-597-7614,4.0
+CUST_0025,David Martinez,69.0,F,92244.41,HR,2015-06-25,user24@company.com,555-483-8135,3.0
+CUST_0026,John Smith,36.0,female,77936.79,Sales,2015-07-02,user25@company.com,555-626-9995,5.0
+CUST_0027,AMANDA THOMAS,75.0,Other,54629.39,Sales,2015-07-10,user26@company.com,555-930-8492,4.0
+CUST_0028,ROBERT JOHNSON,,Female,42176.16,Finance,2015-07-17,user27@company.com,555-313-4401,1.0
+CUST_0029,JAMES TAYLOR,33.0,M,16963.69,Sales,2015-07-24,user28@company.com,555-379-6424,4.0
+CUST_0030,  Emily Davis  ,70.0,M,45616.93,Marketing,2015-08-01,user29@company.com,555-245-4161,
+CUST_0031,David Martinez,22.0,Female,55777.4,Marketing,2015-08-08,user30@company.com,555-552-5155,2.0
+CUST_0032,ROBERT JOHNSON,52.0,female,40256.41,IT,2015-08-15,,555-410-9719,2.0
+CUST_0033,michael brown,29.0,male,57374.86,Finance,2015-08-23,user32@company.com,555-326-7617,2.0
+CUST_0034,ROBERT JOHNSON,42.0,F,61537.04,Operations,2015-08-30,user33@company.com,555-640-9624,1.0
+CUST_0035,JAMES TAYLOR,69.0,M,55502.88,IT,2015-09-06,user34@company.com,555-900-2176,3.0
+CUST_0036,michael brown,76.0,male,46999.95,Marketing,2015-09-14,user35@company.com,555-888-9592,5.0
+CUST_0037,David Martinez,38.0,Female,63373.09,IT,,user36@company.com,555-378-3233,2.0
+CUST_0038,JAMES TAYLOR,53.0,male,68838.81,Finance,2015-09-28,user37@company.com,555-497-5700,3.0
+CUST_0039,jane doe,70.0,Other,38192.02,Finance,2015-10-06,user38@company.com,555-887-6906,4.0
+CUST_0040,  Emily Davis  ,40.0,Male,88218.65,Sales,2015-10-13,user39@company.com,555-792-8526,6.0
+CUST_0041,David Martinez,33.0,M,58028.24,HR,2015-10-20,user40@company.com,555-539-7732,3.0
+CUST_0042,jane doe,74.0,Female,60376.99,Sales,2015-10-28,user41@company.com,555-565-8830,3.0
+CUST_0043,AMANDA THOMAS,,F,74164.29,Finance,2015-11-04,user42@company.com,555-545-7944,5.0
+CUST_0044,David Martinez,,female,64664.32,Marketing,2015-11-11,user43@company.com,555-842-6649,-5.0
+CUST_0045,AMANDA THOMAS,70.0,Other,79062.73,Operations,2015-11-19,user44@company.com,555-172-2951,
+CUST_0046,michael brown,59.0,Female,65742.48,Marketing,2015-11-26,user45@company.com,555-800-8799,1.0
+CUST_0047,jane doe,75.0,F,-1.0,Sales,2015-12-03,user46@company.com,555-712-1595,1.0
+CUST_0048,  Emily Davis  ,56.0,female,67230.07,Operations,2015-12-10,user47@company.com,555-807-5439,4.0
+CUST_0049,JAMES TAYLOR,31.0,female,37125.48,Finance,2025-13-01,user48@company.com,555-952-1858,5.0
+CUST_0050,lisa anderson,,Female,62171.19,Marketing,2015-12-25,user49@company.com,555-499-8385,
+CUST_0051,ROBERT JOHNSON,75.0,Other,59335.4,Finance,2016-01-01,user50@company.com,555-544-5317,2.0
+CUST_0052,John Smith,22.0,male,55837.66,Operations,2016-01-09,user51@company.com,555-482-2030,2.0
+CUST_0053,  Emily Davis  ,,male,57429.25,Operations,2016-01-16,user52@company.com,555-371-8906,4.0
+CUST_0054,jane doe,40.0,female,22363.02,Marketing,2016-01-23,user53@company.com,555-115-2447,1.0
+CUST_0055,lisa anderson,46.0,male,49025.5,Finance,2016-01-31,user54@company.com,555-623-3850,2.0
+CUST_0056,  Emily Davis  ,60.0,Male,61856.9,nan,2016-02-07,user55@company.com,555-852-9106,3.0
+CUST_0057,jane doe,28.0,female,63197.13,Finance,2016-02-14,user56@company.com,555-327-8151,1.0
+CUST_0058,Sarah Wilson,35.0,female,39446.5,Operations,2016-02-22,user57@company.com,555-884-7952,3.0
+CUST_0059,Sarah Wilson,64.0,F,85314.16,Finance,2016-02-29,user58@company.com,555-233-5055,5.0
+CUST_0060,AMANDA THOMAS,29.0,male,42676.5,Sales,,user59@company.com,555-382-2672,1.0
+CUST_0061,  Emily Davis  ,,nan,79389.14,IT,2016-03-15,user60@company.com,555-703-5532,4.0
+CUST_0062,Sarah Wilson,27.0,female,68543.89,nan,2016-03-22,user61@company.com,555-928-7085,5.0
+CUST_0063,jane doe,75.0,Other,47075.45,Sales,15-03-2019,user62@company.com,555-202-8734,5.0
+CUST_0064,AMANDA THOMAS,61.0,Male,,HR,2016-04-06,user63@company.com,555-868-2221,3.0
+CUST_0065,jane doe,34.0,F,36127.26,Marketing,2016-04-13,user64@company.com,555-912-9428,5.0
+CUST_0066,AMANDA THOMAS,78.0,Female,78383.08,HR,2016-04-20,user65@company.com,555-125-4253,2.0
+CUST_0067,  Emily Davis  ,55.0,Other,80011.65,Finance,2016-04-28,user66@company.com,555-810-7957,1.0
+CUST_0068,lisa anderson,24.0,female,46587.6,HR,2016-05-05,user67@company.com,555-866-3681,2.0
+CUST_0069,JAMES TAYLOR,63.0,Male,87849.31,Operations,2016-05-12,user68@company.com,555-642-8482,
+CUST_0070,David Martinez,30.0,M,54999.07,Sales,2016-05-19,user69@company.com,555-896-3665,3.0
+CUST_0071,lisa anderson,57.0,nan,65773.87,Sales,2016-05-27,user70@company.com,555-835-4513,1.0
+CUST_0072,michael brown,59.0,Male,65206.44,HR,2016-06-03,user71@company.com,555-595-6822,5.0
+CUST_0073,jane doe,26.0,F,57313.83,Sales,2016-06-10,user72@company.com,555-601-3072,4.0
+CUST_0074,michael brown,67.0,nan,76216.17,Operations,2016-06-18,user73@company.com,555-286-8795,3.0
+CUST_0075,lisa anderson,44.0,M,75869.77,Sales,2016-06-25,user74@company.com,555-437-4949,1.0
+CUST_0076,AMANDA THOMAS,75.0,nan,25029.36,HR,2016-07-02,user75@company.com,555-136-9328,4.0
+CUST_0077,David Martinez,-10.0,male,86086.8,IT,2016-07-10,user76@company.com,555-607-7370,5.0
+CUST_0078,David Martinez,22.0,Other,26750.16,IT,2016-07-17,user77@company.com,555-419-6959,3.0
+CUST_0079,John Smith,46.0,Male,80650.92,Marketing,2016-07-24,user78@company.com,555-281-6993,1.0
+CUST_0080,David Martinez,54.0,F,82534.1,Sales,2016-08-01,user79@company.com,555-185-6021,1.0
+CUST_0081,JAMES TAYLOR,55.0,F,38180.67,HR,2016-08-08,user80@company.com,555-152-3907,1.0
+CUST_0082,David Martinez,36.0,male,51783.71,nan,2016-08-15,user81@company.com,555-966-4870,
+CUST_0083,lisa anderson,,Other,37885.91,Finance,2016-08-23,user82@company.com,555-532-6085,4.0
+CUST_0084,John Smith,65.0,Other,55701.58,Operations,2016-08-30,user83@company.com,555-698-7546,1.0
+CUST_0085,lisa anderson,1000.0,Other,53839.31,Sales,2016-09-06,user84@company.com,555-495-1938,5.0
+CUST_0086,lisa anderson,18.0,M,75593.21,Sales,,user85@company.com,555-712-3510,1.0
+CUST_0087,ROBERT JOHNSON,39.0,Female,86206.17,IT,2016-09-21,user86@company.com,555-640-2649,4.0
+CUST_0088,John Smith,69.0,M,87913.68,Operations,2016-09-28,user87@company.com,555-718-4435,3.0
+CUST_0089,lisa anderson,34.0,female,48756.64,HR,2016-10-06,user88@company.com,555-229-5179,1.0
+CUST_0090,ROBERT JOHNSON,24.0,female,55815.56,Sales,2016-10-13,user89@company.com,(555)555-5555,
+CUST_0091,ROBERT JOHNSON,42.0,Female,26331.24,IT,2016-10-20,@company.com,555-917-4237,5.0
+CUST_0092,John Smith,62.0,male,43882.6,Marketing,2016-10-27,user91@company.com,555-890-1058,5.0
+CUST_0093,michael brown,21.0,Female,79297.03,nan,2016-11-04,user92@company.com,555-701-5938,1.0
+CUST_0094,AMANDA THOMAS,53.0,F,92311.66,IT,2016-11-11,user93@company.com,555-603-9314,1.0
+CUST_0095,JAMES TAYLOR,23.0,female,35313.02,IT,2016-11-18,user94@company.com,555-747-4345,5.0
+CUST_0096,AMANDA THOMAS,77.0,Male,48150.71,IT,2016-11-26,user95@company.com,555-538-1561,4.0
+CUST_0097,David Martinez,48.0,Male,59471.88,Sales,2016-12-03,user96@company.com,555-217-2737,2.0
+CUST_0098,JAMES TAYLOR,150.0,male,65603.22,Sales,2016-12-10,user97@company.com,555-582-8095,2.0
+CUST_0099,David Martinez,78.0,F,43807.93,Marketing,2016-12-18,user98@company.com,555-511-9266,1.0
+CUST_0100,lisa anderson,61.0,nan,68481.22,Finance,2016-12-25,user99@company.com,555-394-9212,5.0
+CUST_0101,jane doe,71.0,F,50523.21,Finance,2017-01-01,user100@company.com,555-270-6330,3.0
+CUST_0102,John Smith,56.0,,59710.95,Finance,2017-01-09,user101@company.com,555-659-2109,3.0
+CUST_0103,JAMES TAYLOR,44.0,Male,70925.68,Operations,2017-01-16,user102@company.com,,2.0
+CUST_0104,JAMES TAYLOR,27.0,female,60128.45,Operations,2017-01-23,user103@company.com,555-471-7123,4.0
+CUST_0105,lisa anderson,43.0,F,51272.28,Marketing,2017-01-31,user104@company.com,555-579-2174,2.0
+CUST_0106,michael brown,36.0,F,57807.8,Operations,2017-02-07,user105@company.com,555-240-9712,1.0
+CUST_0107,ROBERT JOHNSON,56.0,Male,58232.74,Finance,2017-02-14,user106@company.com,555-732-5466,4.0
+CUST_0108,lisa anderson,79.0,M,52599.78,Finance,2017-02-22,user107@company.com,555-518-8111,3.0
+CUST_0109,Sarah Wilson,20.0,male,54824.08,IT,2017-03-01,user108@company.com,555-342-3800,5.0
+CUST_0110,ROBERT JOHNSON,62.0,Other,91972.94,Operations,2017-03-08,user109@company.com,555-611-8262,5.0
+CUST_0111,John Smith,30.0,male,71218.39,Sales,2017-03-16,user110@company.com,555-325-2541,1.0
+CUST_0112,ROBERT JOHNSON,67.0,F,,Sales,2017-03-23,user111@company.com,555-313-3765,
+CUST_0113,michael brown,45.0,male,73939.09,IT,2017-03-30,user112@company.com,555-166-5491,1.0
+CUST_0114,ROBERT JOHNSON,79.0,Male,53323.61,IT,2017-04-07,user113@company.com,555-711-4083,5.0
+CUST_0115,John Smith,75.0,Male,83462.49,IT,2017-04-14,,555-336-2857,3.0
+CUST_0116,michael brown,37.0,F,67392.84,Sales,2017-04-21,user115@company.com,555-869-2422,5.0
+CUST_0117,AMANDA THOMAS,45.0,F,57853.96,nan,2017-04-28,user116@company.com,555-506-3972,4.0
+CUST_0118,JAMES TAYLOR,25.0,Other,68954.34,IT,2017-05-06,user117@company.com,555-948-6599,5.0
+CUST_0119,JAMES TAYLOR,-5.0,Other,28582.48,Marketing,2017-05-13,user118@company.com,555-746-3269,5.0
+CUST_0120,David Martinez,58.0,female,37464.65,IT,2017-05-20,user119@company.com,abc-def-ghij,4.0
+CUST_0121,AMANDA THOMAS,56.0,F,36121.5,HR,2017-05-28,,555-527-6072,2.0
+CUST_0122,AMANDA THOMAS,18.0,M,62858.86,IT,2017-06-04,user121@company.com,555-515-6463,5.0
+CUST_0123,ROBERT JOHNSON,20.0,male,94650.3,Sales,2017-06-11,user122@company.com,555-361-8450,1.0
+CUST_0124,JAMES TAYLOR,30.0,F,104626.0,Operations,2017-06-19,user123@company.com,555-949-9420,5.0
+CUST_0125,John Smith,45.0,Female,,IT,2017-06-26,user124@company.com,555-987-2313,1.0
+CUST_0126,  Emily Davis  ,79.0,female,70016.89,Operations,2017-07-03,user125@company.com,555-779-2070,
+CUST_0127,  Emily Davis  ,74.0,nan,23978.85,HR,2017-07-11,user126@company.com,555-814-4285,5.0
+CUST_0128,michael brown,77.0,Male,49146.52,Marketing,2017-07-18,user127@company.com,555-857-4095,4.0
+CUST_0129,JAMES TAYLOR,66.0,Other,44244.32,Operations,2017-07-25,user128@company.com,555-420-3321,4.0
+CUST_0130,JAMES TAYLOR,42.0,male,47583.05,Finance,2017-08-02,user129@company.com,555-655-5939,2.0
+CUST_0131,  Emily Davis  ,73.0,F,56637.12,IT,2017-08-09,,555-412-2386,99.0
+CUST_0132,JAMES TAYLOR,50.0,nan,50558.19,HR,2017-08-16,,555-767-7854,1.0
+CUST_0133,ROBERT JOHNSON,55.0,male,20414.0,HR,,user132@company.com,555-773-8637,1.0
+CUST_0134,Sarah Wilson,70.0,Male,74958.21,Operations,2017-08-31,user133@company.com,555-845-4867,5.0
+CUST_0135,jane doe,23.0,Other,38545.14,Marketing,2017-09-07,user134@company.com,555-478-4793,2.0
+CUST_0136,AMANDA THOMAS,75.0,M,64784.94,Sales,2017-09-15,user135@company.com,555-305-3513,2.0
+CUST_0137,David Martinez,61.0,female,101481.65,it,2017-09-22,user136@company.com,555-831-3327,2.0
+CUST_0138,michael brown,62.0,male,41612.31,HR,,user137@company.com,555-747-9809,1.0
+CUST_0139,Sarah Wilson,49.0,male,9394.25,nan,2017-10-06,user138@company.com,555-217-4308,4.0
+CUST_0140,  Emily Davis  ,62.0,M,54279.92,Finance,2017-10-14,user139@company.com,555-408-9067,2.0
+CUST_0141,AMANDA THOMAS,78.0,male,82019.19,HR,,user140@company.com,555-574-7404,1.0
+CUST_0142,JAMES TAYLOR,64.0,Male,99166.95,Marketing,,user141@company.com,555-404-5381,1.0
+CUST_0143,David Martinez,38.0,Male,35409.01,Sales,,user@.com,555-427-4174,4.0
+CUST_0144,JAMES TAYLOR,33.0,M,69933.98,Sales,2017-11-12,,555-162-5782,5.0
+CUST_0145,John Smith,71.0,female,50693.79,HR,2017-11-19,user144@company.com,555-381-6560,5.0
+CUST_0146,John Smith,38.0,F,,Ops,2017-11-27,user145@company.com,555-392-4078,2.0
+CUST_0147,David Martinez,28.0,Female,112886.87,Operations,2017-12-04,user146@company.com,555-738-3983,2.0
+CUST_0148,David Martinez,77.0,F,29940.59,IT,2017-12-11,user147@company.com,555-191-7054,4.0
+CUST_0149,  Emily Davis  ,54.0,male,65074.79,Marketing,2017-12-19,user148@company.com,555-289-3523,2.0
+CUST_0150,David Martinez,53.0,Female,69353.86,HR,2017-12-26,user149@company.com,555-610-5581,4.0
+CUST_0151,ROBERT JOHNSON,52.0,M,81715.73,IT,N/A,user150@company.com,555-743-6609,1.0
+CUST_0152,JAMES TAYLOR,36.0,M,61959.66,Operations,2018-01-10,user151@company.com,555-463-7552,2.0
+CUST_0153,Sarah Wilson,37.0,female,66161.01,IT,,user152@company.com,555-106-2220,1.0
+CUST_0154,lisa anderson,74.0,Female,52167.03,HR,2018-01-24,user153@company.com,555-934-7035,3.0
+CUST_0155,David Martinez,35.0,Male,65382.54,Sales,2018-02-01,user154@company.com,555-694-7523,4.0
+CUST_0156,michael brown,64.0,Female,53136.15,Marketing,2018-02-08,user155@company.com,555-971-1834,3.0
+CUST_0157,John Smith,58.0,male,72431.44,Marketing,2018-02-15,user156@company.com,555-570-2724,2.0
+CUST_0158,ROBERT JOHNSON,66.0,Male,,Sales,2020/12/25,user157@company.com,555-554-3413,1.0
+CUST_0159,AMANDA THOMAS,31.0,Other,,HR,2018-03-02,user158@company.com,555-389-6993,2.0
+CUST_0160,lisa anderson,,Other,59414.74,Marketing,2018-03-09,user159@company.com,555-502-3105,3.0
+CUST_0161,Sarah Wilson,48.0,Other,82521.01,HR,2018-03-16,user160@company.com,555-620-1209,2.0
+CUST_0162,lisa anderson,18.0,M,58972.13,Operations,2018-03-24,user161@company.com,555-140-5911,5.0
+CUST_0163,David Martinez,70.0,Female,24539.35,HR,2018-03-31,user162@company.com,555-272-1233,3.0
+CUST_0164,  Emily Davis  ,71.0,Other,85238.43,IT,2018-04-07,user163@company.com,555-892-4110,2.0
+CUST_0165,John Smith,71.0,F,41885.35,Sales,2018-04-15,user164@company.com,555-218-9526,1.0
+CUST_0166,John Smith,20.0,female,46924.67,HR,2018-04-22,user165@company.com,555-435-6193,2.0
+CUST_0167,AMANDA THOMAS,33.0,nan,48086.77,Operations,,user166@company.com,555-290-5419,1.0
+CUST_0168,  Emily Davis  ,40.0,Other,87488.76,Finance,2018-05-07,user167@company.com,555-246-9475,5.0
+CUST_0169,JAMES TAYLOR,74.0,female,17286.52,Sales,2018-05-14,user168@company.com,555-312-2658,2.0
+CUST_0170,jane doe,28.0,nan,122754.97,Marketing,2018-05-21,user169@company.com,555-817-6024,5.0
+CUST_0171,ROBERT JOHNSON,29.0,F,81121.14,IT,2018-05-29,user170@company.com,555-851-6917,3.0
+CUST_0172,John Smith,27.0,Female,64464.78,Marketing,2018-06-05,user171@company.com,555-121-2794,1.0
+CUST_0173,michael brown,49.0,Female,58902.12,Operations,2018-06-12,user172@company.com,555-968-9296,3.0
+CUST_0174,John Smith,33.0,F,65711.08,Operations,,user173@company.com,555-565-6578,
+CUST_0175,lisa anderson,25.0,Other,70422.45,Marketing,2018-06-27,user174@company.com,555-531-4845,5.0
+CUST_0176,John Smith,55.0,Female,72904.31,Sales,2018-07-04,user175@company.com,555-718-7906,
+CUST_0177,John Smith,29.0,male,71112.09,Marketing,2018-07-12,user176@company.com,555-320-1378,2.0
+CUST_0178,jane doe,41.0,Male,61791.61,HR,2018-07-19,user177@company.com,999-999-9999,5.0
+CUST_0179,jane doe,45.0,Other,56053.23,Marketing,2018-07-26,user178@company.com,555-812-8937,1.0
+CUST_0180,Sarah Wilson,70.0,male,56974.53,IT,2018-08-03,user179@company.com,555-448-1224,1.0
+CUST_0181,JAMES TAYLOR,25.0,female,56101.83,IT,2018-08-10,user180@company.com,555-813-1737,1.0
+CUST_0182,michael brown,75.0,male,82675.4,Finance,2018-08-17,user181@company.com,555-335-1711,1.0
+CUST_0183,John Smith,45.0,Other,71871.13,IT,2018-08-24,user182@company.com,N/A,2.0
+CUST_0184,John Smith,53.0,female,1192.23,Marketing,2018-09-01,user183@company.com,555-722-8173,3.0
+CUST_0185,ROBERT JOHNSON,43.0,Other,73118.02,IT,2018-09-08,user184@company.com,555-335-6246,4.0
+CUST_0186,jane doe,25.0,Female,63894.72,Sales,2018-09-15,user185@company.com,555-203-1748,
+CUST_0187,michael brown,75.0,Male,59625.82,IT,2018-09-23,user186@company.com,555-579-7400,1.0
+CUST_0188,AMANDA THOMAS,,Other,52229.63,HR,2018-09-30,user187@company.com,555-334-7643,2.0
+CUST_0189,Sarah Wilson,67.0,Other,82482.25,Sales,2018-10-07,user188@company.com,555-388-9701,5.0
+CUST_0190,JAMES TAYLOR,45.0,Female,78950.53,Finance,1990-02-30,,555-651-2823,1.0
+CUST_0191,  Emily Davis  ,,M,44542.45,HR,2018-10-22,user190@company.com,555-808-8777,4.0
+CUST_0192,JAMES TAYLOR,54.0,Female,68141.05,Marketing,2018-10-29,user191@company.com,555-236-7519,1.0
+CUST_0193,lisa anderson,58.0,female,40566.87,Marketing,2018-11-06,user192@company.com,555-186-2777,4.0
+CUST_0194,John Smith,53.0,Female,32407.64,Marketing,2018-11-13,user193@company.com,555-298-8630,4.0
+CUST_0195,Sarah Wilson,44.0,Female,47465.66,HR,2018-11-20,user194@company.com,555-536-2777,3.0
+CUST_0196,lisa anderson,71.0,Male,77247.87,HR,2018-11-28,user195@company.com,555-380-8490,3.0
+CUST_0197,michael brown,34.0,Female,79062.5,HR,2018-12-05,user196@company.com,555-863-9893,2.0
+CUST_0198,  Emily Davis  ,26.0,Other,70261.71,Sales,2018-12-12,user197@company.com,555-251-2325,2.0
+CUST_0199,jane doe,50.0,Male,,Operations,2018-12-20,user198@company.com,555-377-6127,4.0
+CUST_0200,Sarah Wilson,70.0,F,70323.57,Sales,2018-12-27,user199@company.com,555-906-3722,1.0
+CUST_0201,Sarah Wilson,37.0,M,47170.37,Marketing,2019-01-03,user200@company.com,555-660-2325,5.0
+CUST_0202,John Smith,30.0,Male,68638.45,Operations,,user201@company.com,555-137-3869,5.0
+CUST_0203,David Martinez,45.0,female,76008.19,IT,2019-01-18,user202@company.com,555-520-2242,7.0
+CUST_0204,Sarah Wilson,65.0,F,75085.83,Marketing,,user203@company.com,555-447-2831,1.0
+CUST_0205,ROBERT JOHNSON,46.0,Male,,Finance,2019-02-02,user204@company.com,555-645-8246,3.0
+CUST_0206,  Emily Davis  ,30.0,Male,74166.08,Sales,2019-02-09,user205@company.com,555-847-2918,5.0
+CUST_0207,  Emily Davis  ,63.0,M,67028.96,HR,2019-02-16,user206@company.com,555-372-4232,4.0
+CUST_0208,ROBERT JOHNSON,52.0,Other,81403.0,Sales,2019-02-23,user207@company.com,555-786-6997,2.0
+CUST_0209,AMANDA THOMAS,78.0,nan,,HR,2019-03-03,user208@company.com,555-407-2824,3.0
+CUST_0210,ROBERT JOHNSON,23.0,male,42362.51,Operations,2019-03-10,user209@company.com,555-543-8280,5.0
+CUST_0211,ROBERT JOHNSON,35.0,male,56738.66,Finance,2019-03-17,user210@company.com,555-304-1404,1.0
+CUST_0212,  Emily Davis  ,68.0,nan,45101.95,nan,2019-03-25,user211@company.com,555-797-6316,5.0
+CUST_0213,JAMES TAYLOR,22.0,Female,46496.43,Finance,2019-04-01,user212@company.com,555-877-4845,4.0
+CUST_0214,  Emily Davis  ,64.0,female,57109.63,Fin.,2019-04-08,user213@company.com,555-859-5210,3.0
+CUST_0215,David Martinez,42.0,F,44151.6,HR,2019-04-16,user214@company.com,555-220-1064,1.0
+CUST_0216,John Smith,19.0,Female,53840.77,Operations,2019-04-23,user215@company.com,555-375-7382,4.0
+CUST_0217,lisa anderson,27.0,Female,22127.71,Finance,2019-04-30,user216@company.com,555-401-1968,2.0
+CUST_0218,JAMES TAYLOR,73.0,nan,64265.87,Marketing,2019-05-08,user217@company.com,,3.0
+CUST_0219,jane doe,47.0,Other,60024.11,Marketing,2019-05-15,user218@company.com,555-294-6002,4.0
+CUST_0220,lisa anderson,67.0,Male,43658.23,Operations,2019-05-22,user219@company.com,555-111-9073,4.0
+CUST_0221,John Smith,76.0,Male,73184.91,HR,2019-05-30,user220@company.com,555-788-2469,1.0
+CUST_0222,David Martinez,62.0,Male,78751.4,Operations,2019-06-06,,555-729-5259,2.0
+CUST_0223,David Martinez,22.0,Male,27848.8,Sales,2019-06-13,user222@company.com,555-650-1823,4.0
+CUST_0224,jane doe,72.0,male,44745.5,Finance,2019-06-21,user223@company.com,555-459-7528,3.0
+CUST_0225,JAMES TAYLOR,73.0,Male,44617.15,Sales,2019-06-28,user224@company.com,555-155-5213,4.0
+CUST_0226,AMANDA THOMAS,50.0,male,41201.94,Marketing,2019-07-05,user225@company.com,555-352-9989,5.0
+CUST_0227,ROBERT JOHNSON,71.0,male,76589.5,Finance,2019-07-13,user226@company.com,555-879-3892,3.0
+CUST_0228,JAMES TAYLOR,18.0,Other,56123.48,Operations,Pending,user227@company.com,555-279-6534,3.0
+CUST_0229,AMANDA THOMAS,35.0,Male,54709.7,Sales,2019-07-27,user228@company.com,555-969-4306,4.0
+CUST_0230,David Martinez,49.0,M,19922.75,IT,2019-08-03,user229@company.com,555-954-4718,0.0
+CUST_0231,  Emily Davis  ,64.0,F,72708.36,HR,2019-08-11,user230@company.com,555-121-2500,3.0
+CUST_0232,John Smith,66.0,Female,35214.83,HR,,user231@company.com,555-942-4641,5.0
+CUST_0233,jane doe,28.0,male,61198.65,IT,2019-08-25,spaces in@email.com,555-192-1191,1.0
+CUST_0234,John Smith,38.0,female,65547.54,Marketing,2019-09-02,user233@company.com,555-202-9587,1.0
+CUST_0235,michael brown,43.0,female,87213.17,Finance,2019-09-09,user234@company.com,,1.0
+CUST_0236,michael brown,42.0,nan,33823.59,HR,2019-09-16,user235@company.com,555-666-5326,3.0
+CUST_0237,JAMES TAYLOR,39.0,female,-390.24,IT,2019-09-24,user236@company.com,555-973-5335,1.0
+CUST_0238,David Martinez,76.0,M,63676.99,Operations,2019-10-01,user237@company.com,555-189-9648,4.0
+CUST_0239,David Martinez,44.0,female,96010.22,IT,2019-10-08,user238@company.com,555-332-6494,1.0
+CUST_0240,ROBERT JOHNSON,66.0,Female,84778.93,nan,2019-10-16,user239@company.com,555-391-9536,5.0
+CUST_0241,ROBERT JOHNSON,30.0,Female,64193.19,Marketing,2019-10-23,user240@company.com,555-763-8595,2.0
+CUST_0242,ROBERT JOHNSON,50.0,male,50167.28,Sales,,user241@company.com,555-756-7273,5.0
+CUST_0243,  Emily Davis  ,51.0,Male,76142.45,HR,2019-11-07,user242@company.com,555-240-9817,3.0
+CUST_0244,lisa anderson,58.0,Other,40529.08,Sales,2019-11-14,user243@company.com,555-383-4994,1.0
+CUST_0245,Sarah Wilson,52.0,M,69527.16,IT,2019-11-21,user244@company.com,555-754-9414,1.0
+CUST_0246,lisa anderson,18.0,male,70109.4,Finance,2019-11-29,user245@company.com,555-843-1462,4.0
+CUST_0247,John Smith,38.0,M,81204.2,Finance,2019-12-06,,555-644-2736,1.0
+CUST_0248,lisa anderson,65.0,Male,115193.2,Marketing,2019-12-13,user247@company.com,555-122-8903,5.0
+CUST_0249,  Emily Davis  ,72.0,female,67848.32,Finance,2019-12-21,user248@company.com,,3.0
+CUST_0250,John Smith,23.0,female,,Finance,2019-12-28,user249@company.com,555-764-2356,2.0
+CUST_0251,lisa anderson,45.0,Other,59488.51,Finance,2020-01-04,user250@company.com,555-184-2054,1.0
+CUST_0252,  Emily Davis  ,34.0,Male,24618.48,IT,2020-01-11,user251@company.com,555-840-7009,2.0
+CUST_0253,Sarah Wilson,22.0,male,46105.74,Finance,2020-01-19,user252@company.com,555-462-1667,1.0
+CUST_0254,lisa anderson,48.0,Other,51814.35,Operations,2020-01-26,user253@company.com,555-398-6976,3.0
+CUST_0255,  Emily Davis  ,22.0,Male,49518.23,Finance,2020-02-02,user254@company.com,555-470-9290,5.0
+CUST_0256,ROBERT JOHNSON,55.0,F,63047.1,nan,2020-02-10,user255@company.com,555-146-5070,3.0
+CUST_0257,David Martinez,20.0,Female,43551.6,nan,2020-02-17,user256@company.com,555-938-9613,2.0
+CUST_0258,ROBERT JOHNSON,70.0,Other,82420.61,IT,2020-02-24,user257@company.com,555-579-4650,1.0
+CUST_0259,David Martinez,40.0,Other,60004.14,Marketing,2020-03-03,user258@company.com,555-161-4620,2.0
+CUST_0260,jane doe,54.0,male,,Sales,2020-03-10,user259@company.com,555-218-9789,5.0
+CUST_0261,jane doe,70.0,M,53442.11,HR,2020-03-17,user260@company.com,555-481-1391,
+CUST_0262,jane doe,54.0,F,63103.81,IT,2020-03-25,user261@company.com,555-151-3650,2.0
+CUST_0263,Sarah Wilson,27.0,male,76501.97,Operations,2020-04-01,no-at-sign,,2.0
+CUST_0264,ROBERT JOHNSON,27.0,Male,42657.4,IT,2020-04-08,user263@company.com,,5.0
+CUST_0265,David Martinez,36.0,Male,46837.67,HR,2020-04-16,NULL,555-337-6501,1.0
+CUST_0266,  Emily Davis  ,34.0,Male,53925.48,HR,2020-04-23,user265@company.com,555-766-7895,2.0
+CUST_0267,John Smith,38.0,Male,33082.58,HR,2020-04-30,user266@company.com,555-235-8574,5.0
+CUST_0268,  Emily Davis  ,31.0,M,43614.84,Marketing,2020-05-08,test@test,555-607-6481,1.0
+CUST_0269,John Smith,26.0,F,50475.58,Finance,2020-05-15,user268@company.com,555-480-5976,1.0
+CUST_0270,michael brown,63.0,female,77487.78,IT,2020-05-22,user269@company.com,555-675-9445,3.0
+CUST_0271,  Emily Davis  ,18.0,Female,65251.23,Finance,2020-05-30,user270@company.com,555-576-7163,5.0
+CUST_0272,lisa anderson,68.0,M,63871.8,Finance,2020-06-06,user271@company.com,123,1.0
+CUST_0273,lisa anderson,62.0,M,77017.96,Operations,2020-06-13,user272@company.com,555-307-3423,3.0
+CUST_0274,JAMES TAYLOR,30.0,female,57252.56,nan,2020-06-20,user273@company.com,555-603-9071,4.0
+CUST_0275,ROBERT JOHNSON,21.0,female,67809.3,Marketing,2020-06-28,user274@company.com,555-265-3908,5.0
+CUST_0276,John Smith,79.0,Female,57935.56,Operations,2020-07-05,user275@company.com,555-716-7755,4.0
+CUST_0277,John Smith,18.0,Female,65307.25,Sales,2020-07-12,user276@company.com,555-701-4883,1.0
+CUST_0278,ROBERT JOHNSON,66.0,female,48344.83,Marketing,2020-07-20,user277@company.com,555-543-4403,5.0
+CUST_0279,Sarah Wilson,57.0,Male,11223.66,Finance,2020-07-27,user278@company.com,555-602-6008,3.0
+CUST_0280,JAMES TAYLOR,49.0,nan,57314.42,Marketing,2020-08-03,user279@company.com,555-178-5009,1.0
+CUST_0281,Sarah Wilson,51.0,male,88454.96,HR,2020-08-11,user280@company.com,555-787-5491,5.0
+CUST_0282,Sarah Wilson,45.0,Female,78524.31,Sales,2020-08-18,user281@company.com,555-707-9593,5.0
+CUST_0283,Sarah Wilson,48.0,Female,79307.95,HR,2020-08-25,user282@company.com,555-323-5613,4.0
+CUST_0284,ROBERT JOHNSON,25.0,female,84722.61,Sales,2020-09-02,,555-733-9427,1.0
+CUST_0285,Sarah Wilson,56.0,F,61773.15,Operations,2020-09-09,user284@company.com,555-526-5211,3.0
+CUST_0286,lisa anderson,43.0,male,63946.31,Finance,2020-09-16,user285@company.com,555-262-1225,3.0
+CUST_0287,jane doe,75.0,male,47646.96,Sales,2020-09-24,user286@company.com,555-329-9183,1.0
+CUST_0288,michael brown,51.0,Female,53678.54,Sales,2020-10-01,user287@company.com,555-281-2341,1.0
+CUST_0289,John Smith,71.0,Male,72315.42,nan,2020-10-08,user288@company.com,555-309-4727,2.0
+CUST_0290,John Smith,71.0,F,84077.69,Marketing,2020-10-16,user289@company.com,555-491-4928,4.0
+CUST_0291,michael brown,20.0,male,57211.07,Operations,2020-10-23,user290@company.com,555-195-3803,1.0
+CUST_0292,ROBERT JOHNSON,76.0,Female,50996.21,Marketing,2020-10-30,,555-185-7558,1.0
+CUST_0293,  Emily Davis  ,67.0,male,60010.56,Finance,2020-11-07,user292@company.com,555-493-7839,2.0
+CUST_0294,ROBERT JOHNSON,29.0,nan,72024.13,Sales,2020-11-14,user293@company.com,555-732-9795,2.0
+CUST_0295,John Smith,18.0,F,31122.9,Operations,2020-11-21,user294@company.com,555-681-1132,5.0
+CUST_0296,John Smith,71.0,F,14076.38,Operations,2020-11-28,user295@company.com,,3.0
+CUST_0297,michael brown,61.0,Other,,IT,2020-12-06,user296@company.com,555-798-3268,4.0
+CUST_0298,Sarah Wilson,22.0,null,35585.75,Finance,2020-12-13,user297@company.com,555-537-8213,5.0
+CUST_0299,ROBERT JOHNSON,47.0,Other,49837.2,Operations,2020-12-20,user298@company.com,555-889-3835,1.0
+CUST_0300,David Martinez,47.0,female,57044.39,Sales,2020-12-28,user299@company.com,555-790-5134,2.0
+CUST_0301,michael brown,76.0,female,50935.03,Sales,2021-01-04,user300@company.com,555-392-7833,3.0
+CUST_0302,lisa anderson,74.0,Female,89049.35,Operations,2021-01-11,,555-261-2909,
+CUST_0303,John Smith,34.0,F,66534.9,Marketing,2021-01-19,user302@company.com,555-203-2963,3.0
+CUST_0304,michael brown,65.0,M,66009.49,Finance,2021-01-26,user303@company.com,555-133-1966,2.0
+CUST_0305,ROBERT JOHNSON,64.0,M,72444.14,Sales,2021-02-02,user304@company.com,555-989-4061,5.0
+CUST_0306,John Smith,,male,37223.34,Operations,2021-02-10,user305@company.com,555-417-7166,5.0
+CUST_0307,  Emily Davis  ,32.0,male,80782.24,Sales,2021-02-17,user306@company.com,555-657-7967,3.0
+CUST_0308,michael brown,54.0,Other,-50000.0,Operations,2021-02-24,user307@company.com,555-746-9101,2.0
+CUST_0309,JAMES TAYLOR,38.0,M,73409.61,Finance,2021-03-04,user308@company.com,555-311-8280,1.0
+CUST_0310,John Smith,31.0,Other,38562.86,Operations,2021-03-11,user309@company.com,555-143-5223,
+CUST_0311,ROBERT JOHNSON,19.0,Other,28924.82,IT,2021-03-18,user310@company.com,555-975-5607,1.0
+CUST_0312,jane doe,28.0,male,76357.79,Operations,2021-03-26,,555-144-4179,2.0
+CUST_0313,David Martinez,68.0,F,67528.19,Operations,2021-04-02,user312@company.com,555-318-5538,5.0
+CUST_0314,AMANDA THOMAS,,nan,41958.97,Finance,2021-04-09,user313@company.com,555-929-3362,5.0
+CUST_0315,Sarah Wilson,55.0,Male,42606.74,Operations,2021-04-17,user314@company.com,555-276-7371,1.0
+CUST_0316,AMANDA THOMAS,77.0,F,82508.7,Finance,2021-04-24,user315@company.com,555-802-6791,4.0
+CUST_0317,ROBERT JOHNSON,51.0,M,36211.76,IT,2021-05-01,user316@company.com,555-366-8013,1.0
+CUST_0318,lisa anderson,55.0,M,92853.46,Finance,2021-05-09,user317@company.com,555-937-5584,1.0
+CUST_0319,lisa anderson,67.0,Other,41987.59,Sales,2021-05-16,user318@company.com,555-801-1686,4.0
+CUST_0320,jane doe,51.0,F,72767.84,nan,2021-05-23,user319@company.com,555-389-1356,2.0
+CUST_0321,Sarah Wilson,35.0,male,53427.63,IT,2021-05-30,test@,555-756-5647,2.0
+CUST_0322,JAMES TAYLOR,47.0,male,72063.75,HR,2021-06-07,user321@company.com,555-886-5418,5.0
+CUST_0323,jane doe,32.0,female,49117.72,Operations,2021-06-14,user322@company.com,555-693-7642,3.0
+CUST_0324,AMANDA THOMAS,500.0,M,56744.14,Finance,2021-06-21,user323@company.com,,3.0
+CUST_0325,jane doe,68.0,Female,60818.38,Operations,2021-06-29,user324@company.com,555-883-6319,5.0
+CUST_0326,AMANDA THOMAS,51.0,female,39956.25,Marketing,2021-07-06,user325@company.com,555-339-3739,3.0
+CUST_0327,John Smith,69.0,male,74816.49,Sales,2021-07-13,user326@company.com,555-782-5784,1.0
+CUST_0328,lisa anderson,999.0,F,49735.73,Sales,2021-07-21,user327@company.com,555-980-1877,1.0
+CUST_0329,John Smith,55.0,male,55428.0,Marketing,2021-07-28,user328@company.com,555-922-1292,4.0
+CUST_0330,David Martinez,50.0,F,40113.01,Marketing,2021-08-04,user329@company.com,555-727-9728,
+CUST_0331,Sarah Wilson,41.0,female,8753.33,Finance,2021-08-12,user330@company.com,555-738-1233,5.0
+CUST_0332,JAMES TAYLOR,32.0,M,56179.44,Marketing,2021-08-19,user331@company.com,,5.0
+CUST_0333,AMANDA THOMAS,77.0,male,108252.31,HR,2021-08-26,user332@company.com,555-324-1966,5.0
+CUST_0334,JAMES TAYLOR,47.0,Other,75692.09,Operations,2021-09-03,user333@company.com,555-989-4863,1.0
+CUST_0335,AMANDA THOMAS,72.0,F,59614.79,Operations,2021-09-10,user334@company.com,555-110-4400,3.0
+CUST_0336,ROBERT JOHNSON,59.0,M,54742.18,IT,2021-09-17,user335@company.com,555-111-9226,5.0
+CUST_0337,jane doe,68.0,Female,60449.32,Marketing,2021-09-25,user336@company.com,555-546-4523,5.0
+CUST_0338,David Martinez,34.0,nan,70942.38,Marketing,2021-10-02,user337@company.com,555-839-4291,1.0
+CUST_0339,lisa anderson,22.0,female,36383.74,HR,2021-10-09,user338@company.com,555-540-2558,1.0
+CUST_0340,AMANDA THOMAS,46.0,Female,82286.43,Sales,2021-10-17,user339@company.com,555-694-7121,1.0
+CUST_0341,JAMES TAYLOR,21.0,Female,74307.63,Sales,2021-10-24,user340@company.com,555-328-5439,3.0
+CUST_0342,David Martinez,27.0,Male,,nan,2021-10-31,user341@company.com,555-179-8520,5.0
+CUST_0343,  Emily Davis  ,73.0,male,68769.51,Operations,2021-11-07,user342@company.com,555-495-6409,2.0
+CUST_0344,  Emily Davis  ,34.0,F,60392.33,Finance,2021-11-15,user343@company.com,555-554-8869,2.0
+CUST_0345,John Smith,27.0,Female,,HR,2021-11-22,user344@company.com,555-642-7017,5.0
+CUST_0346,lisa anderson,34.0,Unknow,,IT,2021-11-29,user345@company.com,555-458-4384,5.0
+CUST_0347,ROBERT JOHNSON,77.0,female,52919.19,IT,2021-12-07,user346@company.com,555-174-1028,5.0
+CUST_0348,JAMES TAYLOR,37.0,M,48527.96,HR,2021-12-14,user347@company.com,555.555.5555,5.0
+CUST_0349,jane doe,41.0,Other,62037.13,IT,2021-12-21,user348@company.com,555-904-6755,3.0
+CUST_0350,jane doe,22.0,Other,90980.4,nan,2021-12-29,user349@company.com,555-630-6062,2.0
+CUST_0351,JAMES TAYLOR,51.0,F,35217.86,IT,2022-01-05,user350@company.com,555-713-9071,4.0
+CUST_0352,Sarah Wilson,23.0,Female,30649.49,IT,2022-01-12,user351@company.com,,2.0
+CUST_0353,ROBERT JOHNSON,70.0,Other,63295.22,HR,2022-01-20,user352@company.com,555-396-4581,2.0
+CUST_0354,David Martinez,19.0,male,61017.75,HR,2022-01-27,user353@company.com,555-814-1572,1.0
+CUST_0355,AMANDA THOMAS,30.0,Other,63466.83,IT,2022-02-03,user354@company.com,555-637-1614,5.0
+CUST_0356,Sarah Wilson,79.0,Other,64879.06,Marketing,2022-02-11,user355@company.com,555-425-4740,5.0
+CUST_0357,AMANDA THOMAS,60.0,Other,55535.95,HR,2022-02-18,user356@company.com,555-974-1358,5.0
+CUST_0358,AMANDA THOMAS,60.0,Male,89797.27,Finance,2022-02-25,user357@company.com,555-805-6906,1.0
+CUST_0359,Sarah Wilson,65.0,Female,27981.92,Finance,2022-03-05,user358@company.com,,3.0
+CUST_0360,John Smith,28.0,male,43430.06,Sales,2022-03-12,user359@company.com,,3.0
+CUST_0361,  Emily Davis  ,68.0,Female,,IT,2022-03-19,,555-924-5260,4.0
+CUST_0362,AMANDA THOMAS,,F,27136.22,Marketing,2022-03-27,user361@company.com,555-672-7941,3.0
+CUST_0363,Sarah Wilson,74.0,F,,Sales,2022-04-03,user362@company.com,555-554-4808,3.0
+CUST_0364,Sarah Wilson,40.0,F,93229.4,IT,2022-04-10,user363@company.com,555-226-9384,5.0
+CUST_0365,michael brown,72.0,female,60417.73,HR,2022-04-17,user364@company.com,000-000-0000,2.0
+CUST_0366,John Smith,33.0,N/A,64614.02,Finance,2022-04-25,user365@company.com,555-629-1091,3.0
+CUST_0367,lisa anderson,48.0,female,,Operations,2022-05-02,,555-238-9672,3.0
+CUST_0368,michael brown,28.0,Male,47672.77,Marketing,2022-05-09,user367@company.com,555-548-9128,1.0
+CUST_0369,michael brown,71.0,F,52496.07,Operations,2022-05-17,user368@company.com,555-151-3513,4.0
+CUST_0370,JAMES TAYLOR,33.0,male,53645.7,Finance,2022-05-24,user369@company.com,555-817-9990,1.0
+CUST_0371,  Emily Davis  ,,Female,85632.88,Operations,2022-05-31,user370@company.com,555-574-1604,5.0
+CUST_0372,Sarah Wilson,21.0,Other,71153.82,HR,2022-06-08,user371@company.com,555-920-7800,2.0
+CUST_0373,  Emily Davis  ,57.0,M,37770.84,IT,2022-06-15,user372@company.com,555-697-8320,4.0
+CUST_0374,ROBERT JOHNSON,21.0,male,64930.1,HR,2022-06-22,user373@company.com,555-613-6622,1.0
+CUST_0375,JAMES TAYLOR,73.0,Other,69964.43,Operations,2022-06-30,user374@company.com,555-953-2699,3.0
+CUST_0376,lisa anderson,42.0,female,82802.98,HR,2022-07-07,user375@company.com,555-105-6780,3.0
+CUST_0377,  Emily Davis  ,20.0,female,91610.81,Finance,2022-07-14,user376@company.com,555-816-5086,4.0
+CUST_0378,jane doe,49.0,male,39698.12,Marketing,2022-07-22,user377@company.com,555-700-1665,3.0
+CUST_0379,AMANDA THOMAS,20.0,female,43782.85,HR,2022-07-29,user378@company.com,555-778-7611,1.0
+CUST_0380,ROBERT JOHNSON,44.0,F,34848.44,Finance,2022-08-05,user379@company.com,555-260-2079,1.0
+CUST_0381,John Smith,46.0,Male,55319.6,Marketing,2022-08-13,user380@company.com,555-327-9340,3.0
+CUST_0382,lisa anderson,49.0,Female,69327.17,IT,2022-08-20,user381@company.com,555-145-6263,3.0
+CUST_0383,ROBERT JOHNSON,67.0,Male,79746.69,Operations,2022-08-27,user382@company.com,555-849-8951,5.0
+CUST_0384,AMANDA THOMAS,78.0,Other,58480.98,IT,2022-09-04,user383@company.com,,2.0
+CUST_0385,JAMES TAYLOR,75.0,Female,53603.05,nan,2022-09-11,user384@company.com,555-512-2755,4.0
+CUST_0386,AMANDA THOMAS,68.0,Female,63035.16,Finance,2022-09-18,user385@company.com,555-555-5555-5555,1.0
+CUST_0387,michael brown,36.0,Male,100.0,Marketing,2022-09-25,user386@company.com,555-486-8233,4.0
+CUST_0388,AMANDA THOMAS,38.0,male,101790.77,HR,2022-10-03,user387@company.com,555-178-1597,5.0
+CUST_0389,michael brown,22.0,nan,27846.78,IT,2022-10-10,user388@company.com,555-735-4273,1.0
+CUST_0390,JAMES TAYLOR,35.0,Male,63694.81,Marketing,2022-10-17,,555-761-7256,5.0
+CUST_0391,David Martinez,45.0,Female,100472.12,Finance,2022-10-25,user390@company.com,555-190-9780,5.0
+CUST_0392,michael brown,59.0,M,60136.0,Sales,2022-11-01,user391@company.com,555-510-9002,3.0
+CUST_0393,John Smith,78.0,male,,IT,2022-11-08,user392@company.com,555-850-5798,4.0
+CUST_0394,AMANDA THOMAS,,F,52851.09,Operations,2022-11-16,user393@company.com,555-561-3986,4.0
+CUST_0395,AMANDA THOMAS,38.0,Female,56392.17,Marketing,2022-11-23,user394@company.com,555-500-3855,3.0
+CUST_0396,John Smith,23.0,M,87456.97,Operations,2022-11-30,user395@company.com,,4.0
+CUST_0397,jane doe,18.0,F,15762.76,Marketing,2022-12-08,user396@company.com,555-156-9022,3.0
+CUST_0398,Sarah Wilson,,F,90668.67,Marketing,2022-12-15,user397@company.com,555-951-5543,1.0
+CUST_0399,David Martinez,58.0,Other,31520.86,Finance,2022-12-22,user398@company.com,555-302-4768,5.0
+CUST_0400,lisa anderson,29.0,Female,54666.95,Finance,,user399@company.com,555-732-5833,5.0
+CUST_0401,michael brown,43.0,Male,51415.11,nan,2023-01-06,user400@company.com,555-301-2353,4.0
+CUST_0402,John Smith,63.0,Female,71771.07,HR,2023-01-13,user401@company.com,555-462-5987,2.0
+CUST_0403,JAMES TAYLOR,51.0,M,28037.51,Marketing,2023-01-21,user402@company.com,555-553-5311,5.0
+CUST_0404,michael brown,66.0,F,69243.45,IT,2023-01-28,user403@company.com,555-654-3934,3.0
+CUST_0405,Sarah Wilson,31.0,Female,100486.19,Operations,2023-02-04,user404@company.com,555-122-2209,2.0
+CUST_0406,JAMES TAYLOR,43.0,Male,32736.52,Finance,2023-02-12,user405@company.com,555-348-9940,2.0
+CUST_0407,ROBERT JOHNSON,62.0,Other,63794.12,Finance,2023-02-19,user406@company.com,555-904-9325,100.0
+CUST_0408,AMANDA THOMAS,44.0,Female,46760.36,Operations,2023-02-26,user407@company.com,555-420-9625,5.0
+CUST_0409,ROBERT JOHNSON,26.0,male,68517.74,Operations,2023-03-06,user408@company.com,555-121-5968,5.0
+CUST_0410,michael brown,43.0,Other,,Marketing,2023-03-13,user409@company.com,,3.0
+CUST_0411,Sarah Wilson,74.0,Male,,Finance,2023-03-20,user410@company.com,555-178-8001,2.0
+CUST_0412,David Martinez,,M,69757.45,Operations,,user411@company.com,555-150-9444,4.0
+CUST_0413,michael brown,74.0,F,96086.96,HR,2023-04-04,user412@company.com,555-345-4264,8.0
+CUST_0414,John Smith,39.0,Female,56181.92,HR,,user413@company.com,555-415-9493,1.0
+CUST_0415,  Emily Davis  ,64.0,Male,74395.16,Finance,2023-04-18,,555-647-3763,5.0
+CUST_0416,michael brown,73.0,Other,34134.54,Operations,2023-04-26,user415@company.com,555-878-4241,2.0
+CUST_0417,AMANDA THOMAS,47.0,male,40871.27,Marketing,2023-05-03,user416@company.com,555-650-6574,3.0
+CUST_0418,AMANDA THOMAS,60.0,Male,69448.13,Marketing,2023-05-10,user417@company.com,555-750-6411,1.0
+CUST_0419,michael brown,65.0,female,89682.32,Marketing,2023-05-18,N/A,555-663-6920,3.0
+CUST_0420,JAMES TAYLOR,78.0,male,67112.27,Sales,2023-05-25,user419@company.com,555-240-5409,3.0
+CUST_0421,  Emily Davis  ,34.0,Other,53738.84,Finance,2023-06-01,user420@company.com,555-283-6783,4.0
+CUST_0422,John Smith,43.0,M,59985.83,Marketing,2023-06-09,user421@company.com,555-812-6406,4.0
+CUST_0423,michael brown,53.0,F,34991.85,HR,2023-06-16,user422@company.com,555-922-8420,-1.0
+CUST_0424,JAMES TAYLOR,18.0,Other,9999999.0,Operations,2023-06-23,user423@company.com,,1.0
+CUST_0425,AMANDA THOMAS,25.0,M,77646.66,IT,2023-07-01,invalid-email,555-485-4301,2.0
+CUST_0426,AMANDA THOMAS,66.0,Female,50958.19,IT,2023-07-08,user425@company.com,555-370-2079,2.0
+CUST_0427,Sarah Wilson,52.0,Male,50599.16,Marketing,2023-07-15,user426@company.com,555-930-6322,5.0
+CUST_0428,michael brown,78.0,female,65317.56,IT,2023-07-23,user427@company.com,555-882-9795,5.0
+CUST_0429,  Emily Davis  ,69.0,nan,51265.61,nan,2023-07-30,user428@company.com,555-237-8982,2.0
+CUST_0430,jane doe,32.0,male,58677.35,Sales,2023-08-06,user429@company.com,555-156-7214,3.0
+CUST_0431,  Emily Davis  ,64.0,Male,101994.44,HR,2023-08-14,user430@company.com,555-693-9791,3.0
+CUST_0432,AMANDA THOMAS,73.0,female,55059.49,HR,2023-08-21,user431@company.com,555-613-6991,4.0
+CUST_0433,AMANDA THOMAS,200.0,Male,52833.2,Sales,2023-08-28,user432@company.com,555-183-8833,4.0
+CUST_0434,ROBERT JOHNSON,31.0,Female,47049.16,Sales,2023-09-04,user433@company.com,555-938-3653,5.0
+CUST_0435,AMANDA THOMAS,43.0,M,74883.84,IT,2023-09-12,user434@company.com,555-909-5864,2.0
+CUST_0436,John Smith,45.0,Other,56375.52,Finance,2023-09-19,user435@company.com,555-566-4969,3.0
+CUST_0437,lisa anderson,40.0,male,47012.54,Operations,2023-09-26,user436@company.com,555-312-8740,2.0
+CUST_0438,michael brown,31.0,Female,86426.08,Operations,2023-10-04,user437@company.com,555-570-3196,1.0
+CUST_0439,  Emily Davis  ,41.0,M,88392.06,IT,2023-10-11,user438@company.com,,2.0
+CUST_0440,lisa anderson,19.0,Female,47991.53,Operations,2023-10-18,user439@company.com,555-503-2309,1.0
+CUST_0441,JAMES TAYLOR,62.0,female,22669.2,Sales,Not Available,user440@company.com,555-481-1864,4.0
+CUST_0442,jane doe,43.0,male,80150.27,HR,2023-11-02,user441@company.com,555-891-6389,4.0
+CUST_0443,John Smith,31.0,Other,46307.4,Operations,,user442@company.com,555-391-9215,5.0
+CUST_0444,  Emily Davis  ,76.0,Male,75812.51,IT,2023-11-17,user443@company.com,555-962-9502,
+CUST_0445,lisa anderson,73.0,Male,20597.92,Finance,2023-11-24,user444@company.com,555-560-2231,2.0
+CUST_0446,jane doe,68.0,M,77851.95,IT,2023-12-01,user445@company.com,555-891-3711,1.0
+CUST_0447,ROBERT JOHNSON,24.0,Other,35776.56,Marketing,2023-12-09,user446@company.com,555-537-8705,4.0
+CUST_0448,John Smith,20.0,F,74615.28,IT,2023-12-16,user447@company.com,555-805-1421,1.0
+CUST_0449,John Smith,64.0,female,60285.46,Sales,2023-12-23,user448@company.com,555-849-1946,4.0
+CUST_0450,ROBERT JOHNSON,40.0,M,40921.21,HR,2023-12-31,user449@company.com,555-262-2834,1.0
+CUST_0451,michael brown,63.0,F,51859.27,HR,2024-01-07,user450@company.com,555-640-8332,4.0
+CUST_0452,ROBERT JOHNSON,60.0,Female,73726.37,Operations,2024-01-14,user451@company.com,555-948-2308,1.0
+CUST_0453,John Smith,64.0,female,62117.89,Sales,2024-01-22,user452@company.com,555-486-7131,4.0
+CUST_0454,John Smith,77.0,Female,71688.26,Marketing,2024-01-29,user453@company.com,555-237-4258,1.0
+CUST_0455,lisa anderson,62.0,Other,99528.81,Sales,2024-02-05,user454@company.com,555-815-7574,2.0
+CUST_0456,AMANDA THOMAS,35.0,male,28715.17,IT,2024-02-12,user455@company.com,555-653-4933,5.0
+CUST_0457,jane doe,75.0,female,92344.25,Sales,2024-02-20,user456@company.com,555-515-2439,1.0
+CUST_0458,ROBERT JOHNSON,55.0,F,62087.12,Sales,2024-02-27,user457@company.com,555-125-5480,5.0
+CUST_0459,jane doe,52.0,male,42024.32,Marketing,2024-03-05,,555-155-4324,2.0
+CUST_0460,ROBERT JOHNSON,68.0,Male,33393.73,IT,2024-03-13,user459@company.com,555-733-1105,2.0
+CUST_0461,JAMES TAYLOR,32.0,F,,Finance,2024-03-20,user460@company.com,555-229-1669,4.0
+CUST_0462,John Smith,42.0,M,78433.0,Finance,2024-03-27,user461@company.com,555-475-9934,5.0
+CUST_0463,AMANDA THOMAS,72.0,Male,,sales,2024-04-04,user462@company.com,555-407-3138,
+CUST_0464,lisa anderson,54.0,Male,90223.1,Operations,2024-04-11,user463@company.com,555-492-1109,4.0
+CUST_0465,AMANDA THOMAS,45.0,M,30976.49,Sales,2024-04-18,user464@company.com,555-660-7728,5.0
+CUST_0466,AMANDA THOMAS,27.0,female,59758.22,HR,2024-04-26,user465@company.com,555-439-6684,1.0
+CUST_0467,AMANDA THOMAS,56.0,Male,34952.13,Marketing,2024-05-03,user466@company.com,555-455-2915,1.0
+CUST_0468,jane doe,74.0,Other,67272.64,Finance,2024-05-10,user467@company.com,555-267-1556,
+CUST_0469,ROBERT JOHNSON,34.0,F,77737.75,Sales,,user468@company.com,555-551-1104,3.0
+CUST_0470,David Martinez,56.0,male,51584.76,Marketing,2024-05-25,user469@company.com,555-249-1145,
+CUST_0471,JAMES TAYLOR,39.0,Male,7915.72,Operations,2024-06-01,user470@company.com,555-815-1873,5.0
+CUST_0472,  Emily Davis  ,300.0,F,63978.96,Marketing,2024-06-09,user471@company.com,555-398-4238,
+CUST_0473,AMANDA THOMAS,79.0,Female,68734.77,Sales,2024-06-16,user472@company.com,555-812-9837,1.0
+CUST_0474,michael brown,61.0,F,68085.9,Operations,2024-06-23,user473@company.com,555-822-7382,5.0
+CUST_0475,jane doe,42.0,male,84715.64,Marketing,2024-07-01,user474@company.com,555-106-3511,5.0
+CUST_0476,lisa anderson,34.0,F,38578.93,Operations,2024-07-08,user475@company.com,555-552-1783,2.0
+CUST_0477,  Emily Davis  ,30.0,M,73604.32,Sales,2024-07-15,user476@company.com,555-996-1370,3.0
+CUST_0478,David Martinez,37.0,male,83850.15,Sales,2024-07-22,user477@company.com,555-648-1486,2.0
+CUST_0479,michael brown,42.0,female,24428.25,Operations,2024-07-30,user478@company.com,555-310-4196,3.0
+CUST_0480,David Martinez,21.0,Female,66393.04,IT,2024-08-06,user479@company.com,555-436-5287,5.0
+CUST_0481,  Emily Davis  ,27.0,M,,HR,2024-08-13,user480@company.com,555-829-3261,3.0
+CUST_0482,AMANDA THOMAS,20.0,female,58369.55,Marketing,2024-08-21,user481@company.com,555-673-9572,5.0
+CUST_0483,michael brown,58.0,F,66953.53,Marketing,2024-08-28,user482@company.com,555-772-1238,5.0
+CUST_0484,David Martinez,62.0,male,50255.43,IT,2024-09-04,user483@company.com,555-631-7843,2.0
+CUST_0485,lisa anderson,35.0,Female,46485.84,IT,2024-09-12,user484@company.com,,2.0
+CUST_0486,ROBERT JOHNSON,,M,0.0,IT,2024-09-19,user485@company.com,555-604-2667,4.0
+CUST_0487,John Smith,53.0,female,,Finance,2024-09-26,user486@company.com,555-136-3691,1.0
+CUST_0488,ROBERT JOHNSON,0.0,female,38283.5,Finance,2024-10-04,user487@company.com,555-688-2996,4.0
+CUST_0489,  Emily Davis  ,39.0,NULL,73587.47,Operations,2024-10-11,user488@company.com,555-501-9023,4.0
+CUST_0490,jane doe,51.0,Other,37024.12,Finance,2024-10-18,user489@company.com,555-805-4247,3.0
+CUST_0491,John Smith,64.0,F,73326.25,Sales,2024-10-26,user490@company.com,555-644-2490,5.0
+CUST_0492,JAMES TAYLOR,25.0,Female,69251.83,Operations,2024-11-02,user491@company.com,555-300-3587,5.0
+CUST_0493,lisa anderson,57.0,female,25483.87,Marketing,2024-11-09,user492@company.com,555-646-4064,5.0
+CUST_0494,JAMES TAYLOR,66.0,Male,46448.71,HR,2024-11-17,user493@company.com,555-736-1832,1.0
+CUST_0495,michael brown,,M,83882.19,HR dept,2024-11-24,user494@company.com,555-141-3440,
+CUST_0496,John Smith,,Female,40376.69,Marketing,2024-12-01,user495@company.com,555-799-2646,3.0
+CUST_0497,JAMES TAYLOR,59.0,Other,50711.91,Marketing,2024-12-09,,555-882-1440,5.0
+CUST_0498,JAMES TAYLOR,58.0,female,69241.22,Operations,2024-12-16,user497@company.com,555-936-3367,4.0
+CUST_0499,David Martinez,54.0,F,75667.81,IT,2024-12-23,user498@company.com,555-652-6190,1.0
+CUST_0500,ROBERT JOHNSON,23.0,female,54969.22,IT,2024-12-31,user499@company.com,555-667-8062,4.0
+CUST_0362,AMANDA THOMAS,,F,27136.22,Marketing,2022-03-27,user361@company.com,555-672-7941,3.0
+CUST_0074,michael brown,67.0,nan,76216.17,Operations,2016-06-18,user73@company.com,555-286-8795,3.0
+CUST_0375,JAMES TAYLOR,73.0,Other,69964.43,Operations,2022-06-30,user374@company.com,555-953-2699,3.0
+CUST_0156,michael brown,64.0,Female,53136.15,Marketing,2018-02-08,user155@company.com,555-971-1834,3.0
+CUST_0105,lisa anderson,43.0,F,51272.28,Marketing,2017-01-31,user104@company.com,555-579-2174,2.0
+CUST_0395,AMANDA THOMAS,38.0,Female,56392.17,Marketing,2022-11-23,user394@company.com,555-500-3855,3.0
+CUST_0378,jane doe,49.0,male,39698.12,Marketing,2022-07-22,user377@company.com,555-700-1665,3.0
+CUST_0125,John Smith,45.0,Female,,IT,2017-06-26,user124@company.com,555-987-2313,1.0
+CUST_0069,JAMES TAYLOR,63.0,Male,87849.31,Operations,2016-05-12,user68@company.com,555-642-8482,
+CUST_0451,michael brown,63.0,F,51859.27,HR,2024-01-07,user450@company.com,555-640-8332,4.0
+CUST_0010,michael brown,30.0,female,44079.48,Finance,2015-03-07,user9@company.com,555-991-3868,4.0
+CUST_0195,Sarah Wilson,44.0,Female,47465.66,HR,2018-11-20,user194@company.com,555-536-2777,3.0
+CUST_0407,ROBERT JOHNSON,62.0,Other,63794.12,Finance,2023-02-19,user406@company.com,555-904-9325,100.0
+CUST_0085,lisa anderson,1000.0,Other,53839.31,Sales,2016-09-06,user84@company.com,555-495-1938,5.0
+CUST_0372,Sarah Wilson,21.0,Other,71153.82,HR,2022-06-08,user371@company.com,555-920-7800,2.0
